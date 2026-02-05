@@ -1,7 +1,7 @@
 ## Dataset Summary
 This dataset was collected by observing students’ academic performance.
 It allows analyzing how factors such as lunch type and parents’ education level may affect students’ scores.
-The dataset is tabular and contains 1000 records and 8 features: gender, parental education level, lunch type, and math, reading, and writing scores etc.
+The dataset is tabular and contains 1000 records and 8 features: gender, parental education level, lunch type, math, reading, writing scores etc.
 
 ---
 
